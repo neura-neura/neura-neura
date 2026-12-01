@@ -95,10 +95,10 @@ Software engineer. I build things, break things, and read about why both matter.
 ### `Layer 06 — latest` · most recent projects
 
 <!-- RECENT-REPOS:START -->
-- [elibro-capture] (https://github.com/neura-neura/elibro-capture) · Python · Captura de rangos de paginas de eLibro con OCR en espanol: login automatizado, deteccion del folio impreso y PDF con texto buscable.
-- [christmas-print-studio] (https://github.com/neura-neura/christmas-print-studio) · Python · Touch-friendly Christmas ornament and name production planner for Bambu Lab A1, with a native macOS app.
-- [utena-mic] (https://github.com/neura-neura/utena-mic) · Java · Use an Android phone as a Windows microphone over your local network.
-- [neura-cinema] (https://github.com/neura-neura/neura-cinema) · HTML · Interfaz web para preparar sesiones temporales de video y subtítulos en un servidor propio
+- [utena-player] (https://github.com/neura-neura/utena-player) · C++ · Windows 95-inspired media player for Windows, powered by mpv.
+- [readest-ios6] (https://github.com/neura-neura/readest-ios6) · Objective-C · A native Readest port for the iPod touch 5 on iOS 6.1.3, with offline reading and Readest Cloud sync.
+- [neura-cinema-world] (https://github.com/neura-neura/neura-cinema-world) · C# · Ready-to-edit VRChat cinema world with synchronized video and bilingual subtitles
+- [neura-cinema-player] (https://github.com/neura-neura/neura-cinema-player) · C# · Portable VRChat video player prefab with synchronized bilingual subtitles and desktop cinema view
 <!-- RECENT-REPOS:END -->
 
 ---
