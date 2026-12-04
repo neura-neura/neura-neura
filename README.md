@@ -95,10 +95,10 @@ Software engineer. I build things, break things, and read about why both matter.
 ### `Layer 06 — latest` · most recent projects
 
 <!-- RECENT-REPOS:START -->
+- [marker-setup-windows] (https://github.com/neura-neura/marker-setup-windows) · Batchfile · Interactive Windows setup for local Marker PDF OCR and Ollama diagnostics
 - [utena-player] (https://github.com/neura-neura/utena-player) · C++ · Windows 95-inspired media player for Windows, powered by mpv.
 - [readest-ios6] (https://github.com/neura-neura/readest-ios6) · Objective-C · A native Readest port for the iPod touch 5 on iOS 6.1.3, with offline reading and Readest Cloud sync.
 - [neura-cinema-world] (https://github.com/neura-neura/neura-cinema-world) · C# · Ready-to-edit VRChat cinema world with synchronized video and bilingual subtitles
-- [neura-cinema-player] (https://github.com/neura-neura/neura-cinema-player) · C# · Portable VRChat video player prefab with synchronized bilingual subtitles and desktop cinema view
 <!-- RECENT-REPOS:END -->
 
 ---
