@@ -95,10 +95,10 @@ Software engineer. I build things, break things, and read about why both matter.
 ### `Layer 06 — latest` · most recent projects
 
 <!-- RECENT-REPOS:START -->
+- [Transcord] (https://github.com/neura-neura/Transcord) · TypeScript · Local voice dictation, optional translation, and hands-free replies for Discord on Windows.
+- [obs-profiles] (https://github.com/neura-neura/obs-profiles) · PowerShell · Portable OBS profiles and restore guides for Twitch on Starlink and VRChat Radio on Windows
 - [neura-cinema-world] (https://github.com/neura-neura/neura-cinema-world) · C# · Ready-to-edit VRChat cinema world with synchronized video and bilingual subtitles
 - [neura-cinema-player] (https://github.com/neura-neura/neura-cinema-player) · C# · Portable VRChat video player prefab with synchronized bilingual subtitles and desktop cinema view
-- [transcord-plugins] (https://github.com/neura-neura/transcord-plugins) · TypeScript · A collection of plugins for Transcord by neura-neura
-- [glitchr2] (https://github.com/neura-neura/glitchr2) · TypeScript · Realtime audio-reactive visual performance studio for VJs
 <!-- RECENT-REPOS:END -->
 
 ---
