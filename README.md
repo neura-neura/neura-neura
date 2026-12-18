@@ -95,10 +95,10 @@ Software engineer. I build things, break things, and read about why both matter.
 ### `Layer 06 — latest` · most recent projects
 
 <!-- RECENT-REPOS:START -->
+- [quest-adb] (https://github.com/neura-neura/quest-adb) · Java · Minimal app that re-enables wireless ADB on your own Meta Quest after a reboot, no USB cable needed.
 - [calendar-generator] (https://github.com/neura-neura/calendar-generator) · JavaScript · Editor de calendarios personalizados para imprimir
 - [Transcord] (https://github.com/neura-neura/Transcord) — 1 stars · TypeScript · Local voice dictation, optional translation, and hands-free replies for Discord on Windows.
 - [transcord-plugins] (https://github.com/neura-neura/transcord-plugins) · TypeScript · A collection of plugins for Transcord by neura-neura
-- [obs-profiles] (https://github.com/neura-neura/obs-profiles) · PowerShell · Portable OBS profiles and restore guides for Twitch on Starlink and VRChat Radio on Windows
 <!-- RECENT-REPOS:END -->
 
 ---
