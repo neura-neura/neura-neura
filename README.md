@@ -95,10 +95,10 @@ Software engineer. I build things, break things, and read about why both matter.
 ### `Layer 06 — latest` · most recent projects
 
 <!-- RECENT-REPOS:START -->
+- [noir-player] (https://github.com/neura-neura/noir-player) · TypeScript · Windows desktop video player built with Tauri, React, and FFmpeg-assisted subtitle/audio fallback.
 - [aqualog-tg] (https://github.com/neura-neura/aqualog-tg) · Python
 - [ts3j-client] (https://github.com/neura-neura/ts3j-client) · Java · TeamSpeak 3 desktop client with shared voice-session timers
 - [utena-player] (https://github.com/neura-neura/utena-player) · C++ · Windows 95-inspired media player for Windows, powered by mpv.
-- [syncplay-fork] (https://github.com/neura-neura/syncplay-fork) · Python · Syncplay fork by Neura with Noir Player and Utena Player support
 <!-- RECENT-REPOS:END -->
 
 ---
