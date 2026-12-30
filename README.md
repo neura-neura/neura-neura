@@ -89,7 +89,7 @@ Software engineer. I build things, break things, and read about why both matter.
 - [kindle-screensaver-converter-gui] (https://github.com/neura-neura/kindle-screensaver-converter-gui) — 39 stars · Python · This project provides a graphical user interface (GUI) for converting images into Kindle-compatible screensavers, simplifying the process by leveraging the core functionality of the original Kindle Screensaver Converter script made by me.
 - [Check-OTA-status] (https://github.com/neura-neura/Check-OTA-status) — 36 stars · Shell · This scriptlet checks the status of OTA (Over-The-Air) update binaries on Kindle devices and informs the user whether updates are enabled or blocked.
 - [kindle-screensaver-converter] (https://github.com/neura-neura/kindle-screensaver-converter) — 17 stars · Python · This Python script converts images into screensavers compatible with Kindle devices (in order to replace the default ones if you know how or use them as screensavers in KOReader).
-- [tagtag] (https://github.com/neura-neura/tagtag) — 8 stars · Kotlin · Android music tag editor for local audio files
+- [tagtag] (https://github.com/neura-neura/tagtag) — 9 stars · Kotlin · Android music tag editor for local audio files
 <!-- POPULAR-REPOS:END -->
 
 ### `Layer 06 — latest` · most recent projects
